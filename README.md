@@ -79,3 +79,9 @@ L. Carrit Delgado Pinheiro, Y.-S. Ting, J. Clindaniel, L. Li, Y. Liang and N. Sh
 ---
 
 This analysis draws on publicly available photographs, transcriptions and astronomical data, with assistance from AI. The study involved no in-person examination of the fragments. The analysis has not been peer reviewed.
+
+## License
+
+The original Python code in [`analysis/`](analysis/) is available under the [MIT License](LICENSE).
+
+The article, data, results and figures are outside the scope of this license. Third-party materials retain their original terms. See [Scope and sources](analysis/README.md#scope-and-sources) for credits and licenses.
