@@ -1,0 +1,26 @@
+<svg width="920" height="372" viewBox="0 0 920 372" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">Mercury and Spica on the two candidate mornings</title><desc id="desc">Positions use ecliptic offsets, with a common scale for both years. The labels give the angular separation.</desc>
+<rect width="920" height="372" fill="#fcfbf8"/>
+<text x="32" y="44" font-size="30" fill="#192f2c" font-family="Georgia,serif" font-weight="400" text-anchor="start">Mercury’s distance from Spica before dawn</text>
+<line x1="460" x2="460" y1="74" y2="302" stroke="#cdd5d0" stroke-width="1"/>
+<text x="233" y="95" font-size="21" fill="#105f59" font-family="Arial,sans-serif" font-weight="700" text-anchor="middle">6 October 367 BCE</text>
+<line x1="88" x2="378" y1="270" y2="270" stroke="#cdd5d0" stroke-width="1"/>
+<line x1="233" x2="233" y1="122" y2="290" stroke="#cdd5d0" stroke-width="1"/>
+<line x1="233" x2="257.14" y1="270" y2="152.18" stroke="#105f59" stroke-width="2.5"/>
+<circle cx="257.14" cy="152.18" r="7" fill="#105f59"/>
+<circle cx="233" cy="270" r="7" fill="#192f2c"/>
+<text x="272.14" y="158.18" font-size="18" fill="#105f59" font-family="Arial,sans-serif" font-weight="700" text-anchor="start">Mercury</text>
+<text x="248" y="276" font-size="18" fill="#192f2c" font-family="Arial,sans-serif" font-weight="700" text-anchor="start">Spica</text>
+<text x="211" y="217" font-size="23" fill="#105f59" font-family="Arial,sans-serif" font-weight="700" text-anchor="end">4.15°</text>
+<text x="687" y="95" font-size="21" fill="#943f22" font-family="Arial,sans-serif" font-weight="700" text-anchor="middle">1 October 570 BCE</text>
+<line x1="542" x2="832" y1="270" y2="270" stroke="#cdd5d0" stroke-width="1"/>
+<line x1="687" x2="687" y1="122" y2="290" stroke="#cdd5d0" stroke-width="1"/>
+<line x1="687" x2="649.69" y1="270" y2="163.64" stroke="#943f22" stroke-width="2.5"/>
+<circle cx="649.69" cy="163.64" r="7" fill="#943f22"/>
+<circle cx="687" cy="270" r="7" fill="#192f2c"/>
+<text x="634.69" y="169.64" font-size="18" fill="#943f22" font-family="Arial,sans-serif" font-weight="700" text-anchor="end">Mercury</text>
+<text x="702" y="276" font-size="18" fill="#192f2c" font-family="Arial,sans-serif" font-weight="700" text-anchor="start">Spica</text>
+<text x="709" y="217" font-size="23" fill="#943f22" font-family="Arial,sans-serif" font-weight="700" text-anchor="start">3.89°</text>
+<line x1="32" x2="888" y1="318" y2="318" stroke="#cdd5d0" stroke-width="1"/>
+<text x="32" y="348" font-size="17" fill="#50625f" font-family="Arial,sans-serif" font-weight="400" text-anchor="start">North is up and east is to the left. The surviving 2½ cubits correspond to about 5°.</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg width="920" height="330" viewBox="0 0 920 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">Dates remaining after each observation</title><desc id="desc">Each row uses the same three observations. Astronomy Engine repeats the calculation for calendar dates only.</desc>
+<rect width="920" height="330" fill="#fcfbf8"/>
+<text x="32" y="46" font-size="30" fill="#192f2c" font-family="Georgia,serif" font-weight="400" text-anchor="start">Possible first evenings of the month</text>
+<rect x="762" y="68" width="139" height="203" fill="#e2eee8"/>
+<text x="330" y="98" font-size="17" fill="#50625f" font-family="Arial,sans-serif" font-weight="400" text-anchor="middle">At the start</text>
+<text x="492" y="98" font-size="17" fill="#50625f" font-family="Arial,sans-serif" font-weight="400" text-anchor="middle">Venus</text>
+<text x="652" y="98" font-size="17" fill="#50625f" font-family="Arial,sans-serif" font-weight="400" text-anchor="middle">Moon and star</text>
+<text x="831" y="98" font-size="17" fill="#50625f" font-family="Arial,sans-serif" font-weight="400" text-anchor="middle">Moon and Mars</text>
+<line x1="32" x2="888" y1="117" y2="117" stroke="#cdd5d0" stroke-width="1"/>
+<text x="32" y="151" font-size="20" fill="#192f2c" font-family="Arial,sans-serif" font-weight="400" text-anchor="start">Calendar</text>
+<text x="330" y="151" font-size="24" fill="#192f2c" font-family="Arial,sans-serif" font-weight="400" text-anchor="middle">26,010</text>
+<text x="492" y="151" font-size="24" fill="#192f2c" font-family="Arial,sans-serif" font-weight="400" text-anchor="middle">65</text>
+<text x="652" y="151" font-size="24" fill="#192f2c" font-family="Arial,sans-serif" font-weight="400" text-anchor="middle">17</text>
+<text x="831" y="151" font-size="24" fill="#105f59" font-family="Arial,sans-serif" font-weight="700" text-anchor="middle">1</text>
+<line x1="32" x2="888" y1="169" y2="169" stroke="#cdd5d0" stroke-width="1"/>
+<text x="32" y="203" font-size="20" fill="#192f2c" font-family="Arial,sans-serif" font-weight="400" text-anchor="start">Every evening</text>
+<text x="330" y="203" font-size="24" fill="#192f2c" font-family="Arial,sans-serif" font-weight="400" text-anchor="middle">256,036</text>
+<text x="492" y="203" font-size="24" fill="#192f2c" font-family="Arial,sans-serif" font-weight="400" text-anchor="middle">614</text>
+<text x="652" y="203" font-size="24" fill="#192f2c" font-family="Arial,sans-serif" font-weight="400" text-anchor="middle">17</text>
+<text x="831" y="203" font-size="24" fill="#105f59" font-family="Arial,sans-serif" font-weight="700" text-anchor="middle">1</text>
+<line x1="32" x2="888" y1="221" y2="221" stroke="#cdd5d0" stroke-width="1"/>
+<text x="32" y="255" font-size="20" fill="#192f2c" font-family="Arial,sans-serif" font-weight="400" text-anchor="start">Astronomy Engine</text>
+<text x="330" y="255" font-size="24" fill="#192f2c" font-family="Arial,sans-serif" font-weight="400" text-anchor="middle">26,010</text>
+<text x="492" y="255" font-size="24" fill="#192f2c" font-family="Arial,sans-serif" font-weight="400" text-anchor="middle">65</text>
+<text x="652" y="255" font-size="24" fill="#192f2c" font-family="Arial,sans-serif" font-weight="400" text-anchor="middle">18</text>
+<text x="831" y="255" font-size="24" fill="#105f59" font-family="Arial,sans-serif" font-weight="700" text-anchor="middle">1</text>
+<line x1="32" x2="888" y1="271" y2="271" stroke="#cdd5d0" stroke-width="1"/>
+<text x="32" y="305" font-size="18" fill="#50625f" font-family="Arial,sans-serif" font-weight="400" text-anchor="start">Initial distance limits, 45 minutes after sunset or before sunrise.</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg width="920" height="391" viewBox="0 0 920 391" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">The Moon’s position west of Mars on the 25th</title><desc id="desc">The 367 BCE position falls inside the range of twelve diary measurements. The 570 BCE position falls outside it.</desc>
+<rect width="920" height="391" fill="#fcfbf8"/>
+<text x="32" y="46" font-size="30" fill="#192f2c" font-family="Georgia,serif" font-weight="400" text-anchor="start">How far west of Mars was the Moon?</text>
+<rect x="631.33" y="69" width="176.00" height="221" fill="#e1eee7"/>
+<line x1="866" x2="866" y1="75" y2="296" stroke="#cdd5d0" stroke-width="1"/>
+<text x="866" y="321" font-size="18" fill="#50625f" font-family="Arial,sans-serif" font-weight="400" text-anchor="middle">Mars</text>
+<line x1="822" x2="822" y1="284" y2="296" stroke="#cdd5d0" stroke-width="1"/>
+<line x1="778" x2="778" y1="284" y2="296" stroke="#cdd5d0" stroke-width="1"/>
+<line x1="734" x2="734" y1="284" y2="296" stroke="#cdd5d0" stroke-width="1"/>
+<line x1="690" x2="690" y1="284" y2="296" stroke="#cdd5d0" stroke-width="1"/>
+<line x1="646" x2="646" y1="75" y2="296" stroke="#cdd5d0" stroke-width="1"/>
+<text x="646" y="321" font-size="18" fill="#50625f" font-family="Arial,sans-serif" font-weight="400" text-anchor="middle">5°</text>
+<line x1="602" x2="602" y1="284" y2="296" stroke="#cdd5d0" stroke-width="1"/>
+<line x1="558" x2="558" y1="284" y2="296" stroke="#cdd5d0" stroke-width="1"/>
+<line x1="514" x2="514" y1="284" y2="296" stroke="#cdd5d0" stroke-width="1"/>
+<line x1="470" x2="470" y1="284" y2="296" stroke="#cdd5d0" stroke-width="1"/>
+<line x1="426" x2="426" y1="75" y2="296" stroke="#cdd5d0" stroke-width="1"/>
+<text x="426" y="321" font-size="18" fill="#50625f" font-family="Arial,sans-serif" font-weight="400" text-anchor="middle">10°</text>
+<line x1="382" x2="382" y1="284" y2="296" stroke="#cdd5d0" stroke-width="1"/>
+<line x1="338" x2="338" y1="284" y2="296" stroke="#cdd5d0" stroke-width="1"/>
+<line x1="294" x2="294" y1="284" y2="296" stroke="#cdd5d0" stroke-width="1"/>
+<line x1="250" x2="250" y1="284" y2="296" stroke="#cdd5d0" stroke-width="1"/>
+<line x1="206" x2="206" y1="75" y2="296" stroke="#cdd5d0" stroke-width="1"/>
+<text x="206" y="321" font-size="18" fill="#50625f" font-family="Arial,sans-serif" font-weight="400" text-anchor="middle">15°</text>
+<text x="32" y="125" font-size="19" fill="#192f2c" font-family="Arial,sans-serif" font-weight="400" text-anchor="start">12 diary entries</text>
+<line x1="206" x2="866" y1="141" y2="141" stroke="#cdd5d0" stroke-width="1"/>
+<circle cx="807.33" cy="134" r="6.5" fill="#50625f"/>
+<circle cx="778.0" cy="134" r="6.5" fill="#50625f"/>
+<circle cx="778.0" cy="119" r="6.5" fill="#50625f"/>
+<circle cx="778.0" cy="104" r="6.5" fill="#50625f"/>
+<circle cx="748.67" cy="134" r="6.5" fill="#50625f"/>
+<circle cx="734.0" cy="134" r="6.5" fill="#50625f"/>
+<circle cx="734.0" cy="119" r="6.5" fill="#50625f"/>
+<circle cx="690.0" cy="134" r="6.5" fill="#50625f"/>
+<circle cx="690.0" cy="119" r="6.5" fill="#50625f"/>
+<circle cx="690.0" cy="104" r="6.5" fill="#50625f"/>
+<circle cx="690.0" cy="89" r="6.5" fill="#50625f"/>
+<circle cx="631.33" cy="134" r="6.5" fill="#50625f"/>
+<text x="32" y="208" font-size="19" fill="#105f59" font-family="Arial,sans-serif" font-weight="700" text-anchor="start">367 BCE</text>
+<line x1="206" x2="866" y1="202" y2="202" stroke="#cdd5d0" stroke-width="1"/>
+<circle cx="655.43" cy="202" r="8" fill="#105f59"/>
+<text x="671.43" y="194" font-size="20" fill="#105f59" font-family="Arial,sans-serif" font-weight="700" text-anchor="start">4.79°</text>
+<text x="32" y="268" font-size="19" fill="#943f22" font-family="Arial,sans-serif" font-weight="700" text-anchor="start">570 BCE</text>
+<line x1="206" x2="866" y1="262" y2="262" stroke="#cdd5d0" stroke-width="1"/>
+<circle cx="256.17" cy="262" r="8" fill="#943f22"/>
+<text x="272.17" y="254" font-size="20" fill="#943f22" font-family="Arial,sans-serif" font-weight="700" text-anchor="start">13.86°</text>
+<text x="32" y="366" font-size="17" fill="#50625f" font-family="Arial,sans-serif" font-weight="400" text-anchor="start">Each dot above represents a recorded distance. The shaded band spans 1.33° to 5.33° west.</text>
+</svg>

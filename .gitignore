@@ -1,0 +1,13 @@
+# Only the study inputs and reproducible results belong in the repository.
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env*
+cache/
+build/
+*.log
+*.pem
+*.key
+.pytest_cache/
+.ruff_cache/

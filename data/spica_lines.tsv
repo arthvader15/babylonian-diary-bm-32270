@@ -1,0 +1,7 @@
+volume	oracc	label	identifier	word	witness	line_final	damaged	mercury_before	only_gap_before	other_signs
+1	X103661	i 28'	X103661.30	X103661.30.7	A	False	True	False	False	7
+1	X103661	iii 9'	X103661.85	X103661.85.5	A	False	False	False	False	1
+1	X103661	iii 12'	X103661.89	X103661.89.2	A	False	False	False	False	5
+1	X103661	iii 13'	X103661.90	X103661.90.4	A	False	False	True	False	3
+1	X103661	iii Br3	X103661.91	X103661.91.5	B	False	True	True	False	21
+1	X103661	iv 9'	X103661.129	X103661.129.2	A	True	False	False	True	0

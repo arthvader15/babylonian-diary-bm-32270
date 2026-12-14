@@ -1,0 +1,5 @@
+* text=auto eol=lf
+data/** -text
+*.html -text
+*.gz binary
+*.pdf binary
